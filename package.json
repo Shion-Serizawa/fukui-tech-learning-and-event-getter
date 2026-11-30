@@ -20,15 +20,15 @@
     "collect:local": "curl -sS \"http://localhost:8787/__scheduled?cron=17+*/3+*+*+*\""
   },
   "devDependencies": {
-    "@cloudflare/vitest-plugin": "1.8.3",
+    "@cloudflare/vitest-plugin": "1.9.0",
     "@types/node": "24.19.2",
-    "@vitest/coverage-istanbul": "5.1.0",
-    "oxfmt": "0.79.0",
-    "oxlint": "1.94.0",
-    "oxlint-tsgolint": "7.0.2007",
+    "@vitest/coverage-istanbul": "5.1.1",
+    "oxfmt": "0.80.0",
+    "oxlint": "1.95.0",
+    "oxlint-tsgolint": "7.0.2008",
     "typescript": "7.0.2",
-    "vitest": "5.1.0",
-    "wrangler": "4.163.0"
+    "vitest": "5.1.1",
+    "wrangler": "4.166.0"
   },
   "engines": {
     "node": ">=24.22.0"
